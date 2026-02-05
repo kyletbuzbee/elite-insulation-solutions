@@ -5,11 +5,11 @@ const Privacy: React.FC = () => {
   return (
     <div className="min-h-screen pt-24 pb-20 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
       <div className="text-center mb-12">
-        <div className="w-16 h-16 bg-energy-500/20 rounded-full flex items-center justify-center mx-auto mb-6">
-          <ShieldCheck className="w-8 h-8 text-energy-500" />
+        <div className="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-6">
+          <ShieldCheck className="w-8 h-8 text-primary" />
         </div>
         <h1 className="text-4xl font-bold text-white mb-4">Privacy Policy</h1>
-        <p className="text-slate-400">Your privacy is important to us</p>
+        <p className="text-text-light">Your privacy is important to us</p>
       </div>
 
       <div className="bg-white/5 rounded-2xl p-8 border border-white/10">
@@ -78,7 +78,7 @@ const Privacy: React.FC = () => {
             If you have questions about this Privacy Policy or would like to exercise your privacy rights, 
             please contact us:
           </p>
-          <div className="bg-navy-800/50 rounded-lg p-6 border border-white/10">
+          <div className="bg-dark/50 rounded-lg p-6 border border-white/10">
             <p className="text-slate-300 mb-2">
               <strong>Email:</strong> info@eliteinsulation.com
             </p>
@@ -100,7 +100,7 @@ const Privacy: React.FC = () => {
       </div>
 
       <div className="text-center mt-12">
-        <p className="text-slate-400 text-sm">
+        <p className="text-text-light text-sm">
           Last updated: January 2026
         </p>
       </div>

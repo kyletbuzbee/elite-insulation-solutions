@@ -5,11 +5,11 @@ const Terms: React.FC = () => {
   return (
     <div className="min-h-screen pt-24 pb-20 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
       <div className="text-center mb-12">
-        <div className="w-16 h-16 bg-energy-500/20 rounded-full flex items-center justify-center mx-auto mb-6">
-          <FileText className="w-8 h-8 text-energy-500" />
+        <div className="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-6">
+          <FileText className="w-8 h-8 text-primary" />
         </div>
         <h1 className="text-4xl font-bold text-white mb-4">Terms of Service</h1>
-        <p className="text-slate-400">Please read these terms carefully</p>
+        <p className="text-text-light">Please read these terms carefully</p>
       </div>
 
       <div className="bg-white/5 rounded-2xl p-8 border border-white/10">
@@ -102,7 +102,7 @@ const Terms: React.FC = () => {
       </div>
 
       <div className="text-center mt-12">
-        <p className="text-slate-400 text-sm">
+        <p className="text-text-light text-sm">
           Last updated: January 2026
         </p>
       </div>

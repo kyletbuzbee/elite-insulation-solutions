@@ -50,7 +50,7 @@ const ScrollToTopButton: React.FC = () => {
       {isVisible && (
         <button
           onClick={scrollToTop}
-          className="fixed bottom-8 right-8 p-3 bg-energy-500/90 hover:bg-energy-600 text-white rounded-full shadow-lg shadow-energy-500/30 backdrop-blur-md border border-white/20 transition-all duration-300 hover:-translate-y-1 hover:shadow-energy-500/50 z-50 group"
+          className="fixed bottom-8 right-8 p-3 bg-primary/90 hover:bg-primary-dark text-white rounded-full shadow-lg shadow-primary/30 backdrop-blur-md border border-white/20 transition-all duration-300 hover:-translate-y-1 hover:shadow-primary/50 z-50 group"
           aria-label="Scroll to top"
         >
           <svg className="w-6 h-6 group-hover:translate-y-[-2px] transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -66,7 +66,7 @@ const App: React.FC = () => {
   return (
     <Router>
       <ScrollToTop />
-      <div className="flex flex-col min-h-screen bg-navy-900 text-slate-50 font-sans selection:bg-energy-500 selection:text-white">
+      <div className="flex flex-col min-h-screen bg-dark text-slate-50 font-sans selection:bg-primary selection:text-white">
         <Navbar />
         <main className="flex-grow">
           <Routes>

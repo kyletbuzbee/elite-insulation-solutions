@@ -4,11 +4,11 @@ import { Link } from 'react-router-dom';
 
 const NotFound: React.FC = () => {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-navy-900">
+    <div className="min-h-screen flex items-center justify-center bg-dark">
       <div className="text-center max-w-md mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-white/5 rounded-3xl p-8 border border-white/10 shadow-2xl shadow-energy-500/10">
-          <div className="w-16 h-16 bg-energy-500/20 rounded-full flex items-center justify-center mx-auto mb-6">
-            <AlertTriangle className="w-8 h-8 text-energy-500" />
+        <div className="bg-white/5 rounded-3xl p-8 border border-white/10 shadow-2xl shadow-primary/10">
+          <div className="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-6">
+            <AlertTriangle className="w-8 h-8 text-primary" />
           </div>
           
           <h1 className="text-6xl font-bold text-white mb-4">404</h1>
@@ -22,7 +22,7 @@ const NotFound: React.FC = () => {
           <div className="space-y-4">
             <Link 
               to="/" 
-              className="flex items-center justify-center space-x-3 w-full bg-energy-500 hover:bg-energy-600 text-white font-bold py-3 px-6 rounded-xl transition-all shadow-lg shadow-energy-500/25"
+              className="flex items-center justify-center space-x-3 w-full bg-primary hover:bg-primary-dark text-white font-bold py-3 px-6 rounded-xl transition-all shadow-lg shadow-primary/25"
             >
               <Home className="w-5 h-5" />
               <span>Return Home</span>
@@ -38,9 +38,9 @@ const NotFound: React.FC = () => {
           </div>
 
           <div className="mt-8 pt-6 border-t border-white/10">
-            <p className="text-slate-400 text-sm">
+            <p className="text-text-light text-sm">
               Need help finding what you're looking for? 
-              <Link to="/contact" className="text-energy-500 hover:text-energy-400 transition-colors">
+              <Link to="/contact" className="text-primary hover:text-primary-dark transition-colors">
                 Contact us
               </Link>
             </p>
