@@ -22,7 +22,7 @@ export default defineConfig(({ mode }) => {
         }
       },
       // GitHub Pages configuration
-      base: isProduction ? '/elite-insulation-solutions/' : '/',
+      base: isProduction ? '/GFB-insulation/' : '/',
       build: {
         outDir: 'dist',
         sourcemap: !isProduction,
